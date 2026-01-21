@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment variables
+.env
+
+# OS / Editor
+.DS_Store
+
+# Local & runtime data
+.local/
+.replit/
+
+# Server runtime files
+server/uploads/
+server/public/
+
+# Assets & archives
+attached_assets/
+billing-1.zip
+*.tar.gz
+*.tar.gz.local/
+
+# Vite / tooling
+vite.config.ts.*
